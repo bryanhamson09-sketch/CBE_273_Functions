@@ -1,0 +1,171 @@
+Component,h_form,Phase of formation,h_combust_l,h_combust_g,Phase of combustion
+Acetaldehyde,-166.2,gas,-1104.5,0,gas
+Acetic Acid Liquid,-486.2,liquid,-815.07,0,liquid
+Acetic Acid,-438.15,gas,,-919.73,gas
+Acetone Liquid,-248.2,liquid,-1659.16,0,liquid
+Acetone,-216.7,gas,0,-1821.4,gas
+Acetylene,226.8,gas,-1257.07,0,gas
+Ammonia Liquid,-67.2,liquid,0,0,0
+Ammonia,-46.2,gas,-316.84,0,gas
+Ammonium Hydroxide,-366.48,aqueous,0,0,0
+Ammonium Nitrate,-365.14,solid,0,0,0
+Ammonium Nitrate,-399.36,aqueous,0,0,0
+Ammonium Sulfate,-1179.3,solid,0,0,0
+Ammonium Sulfate,-1173.1,aqueous,0,0,0
+Aniline,0,0,-3250.16,0,liquid
+Benzaldehyde Liquid,-88.83,liquid,-3401.2,0,liquid
+Benzaldehyde,-36.79,gas,0,0,0
+Benzene Liquid,48.66,liquid,-3138.76,0,liquid
+Benzene,82.93,gas,0,-3301.5,gas
+Benzoic Acid,0,0,-3171.97,0,solid
+Benzyl Alcohol,0,0,-3569.9,0,liquid
+Bromine Liquid,0,liquid,0,0,0
+"1,2-Butadiene",0,0,-2461.87,0,gas
+"1,3-Butadiene",0,0,-2409.57,0,gas
+n-Butane Liquid,-147,liquid,0,-2855.6,liquid
+n-Butane,-129.79,gas,-2656.43,0,gas
+Isobutane Liquid,-158.4,liquid,0,-2849,liquid
+Isobutane,-134.5,gas,-2648.23,0,gas
+1-Butene,1.17,gas,-2540.9,0,gas
+Calcium Carbide,-59.8,solid,0,0,0
+Calcium Carbonate,0,0,0,0,0
+Calcium Chloride,-794.96,solid,0,0,0
+Calcium Hydroxide,-986.59,solid,0,0,0
+Calcium Oxide,-635.6,solid,0,0,0
+Calcium Phosphate,-4138,solid,0,0,0
+Calcium Silicate,-1584,solid,0,0,0
+Calcium Sulfate,-1432.7,solid,0,0,0
+Calcium Sulfate,-1450.4,aqueous,0,0,0
+Calcium Sulfate-gypsum,-2021,solid,0,0,0
+Carbon,0,solid,0,-393.51,solid
+Carbon Dioxide Liquid,-412.9,liquid,0,0,0
+Carbon Dioxide,-393.5,gas,0,0,0
+Carbon Disulfide Liquid,87.9,liquid,-1275.54,0,liquid
+Carbon Disulfide,116.94,gas,1102.6,0,gas
+Carbon Monoxide,-110.52,gas,0,-282.99,gas
+Carbon Tetrachloride  Liquid,-139.5,liquid,267.88,0,liquid
+Carbon Tetrachloride,-95.8,gas,0,-385,gas
+Chlorine,0,gas,0,0,0
+Chlorobenzene,0,0,2980.98,0,liquid
+Chloroform Liquid,-131.8,liquid,-381.75,0,liquid
+Copper,0,solid,0,0,0
+Cyclohexane Liquid,-156.2,liquid,-3658.81,0,liquid
+Cyclohexane,-123.1,gas,0,-3953,gas
+Cyclopentane Liquid,-105.9,liquid,-3072.39,0,liquid
+Cyclopentane,-77.2,gas,0,-3319.5,gas
+n-Decane Liquid,-249.7,liquid,-6305.81,0,liquid
+n-Decane,0,0,0,-6829.7,gas
+Diethyl Ether Liquid,-272.8,liquid,-2504.34,0,liquid
+Ethane,-83.79,gas,-1428.73,0,gas
+Ethyl Acetate Liquid,-463.2,liquid,-2046.67,0,liquid
+Ethyl Acetate,-444.49,gas,0,0,0
+Ethanol Liquid,-277.63,liquid,-1238.13,0,liquid
+Ethanol,-235.31,gas,,-1409.25,gas
+Ethyl Benzene Liquid,-12.46,liquid,-4351.3,0,liquid
+Ethyl Benzene,29.79,gas,,-4607.1,gas
+Ethyl Bromide,-54.4,gas,-1285.03,0,liquid
+Ethyl Chloride,-112.29,gas,-1279.32,0,gas
+3-Ethyl Hexane Liquid,-250.5,liquid,0,-5407.1,liquid
+3-Ethyl Hexane,-210.9,gas,0,-5509.8,gas
+Ethylene,52.28,gas,-1323.2,0,gas
+Ethylene Glycol Liquid,-451.5,liquid,-1072.54,0,liquid
+Ethylene Glycol,-387.1,gas,0,0,0
+Ferric Oxide,-822.2,solid,0,0,0
+Ferrous Oxide,-272.05,solid,0,0,0
+Ferrous Sulfide,-101.67,solid,0,0,0
+Formaldehyde,-108.6,gas,-526.75,0,gas
+Formic Acid Liquid,-409.2,liquid,-234.76,0,liquid
+Formic Acid,-378.6,gas,0,0,0
+Glycerol Liquid,-665.9,liquid,-1498.95,0,liquid
+Helium,0,gas,0,0,0
+n-Heptane Liquid,-224.4,liquid,-4469.75,0,liquid
+n-Heptane,-187.8,gas,0,-4853.5,gas
+n-Hexane Liquid,-198.8,liquid,-3857.92,0,liquid
+n-Hexane,-167.2,gas,0,-4194.8,gas
+Hydrogen,0,gas,-241.83,0,gas
+Hydrogen Bromide,-36.23,gas,0,0,0
+Hydrogen Chloride,-92.31,gas,0,0,0
+Hydrogen Cyanide,135.14,gas,0,0,0
+Hydrogen Fluoride,-272.55,gas,0,0,0
+Hydrogen Fluoride,-316.9,aqueous,0,0,0
+Hydrogen Sulfide,-20.5,gas,-518.17,0,gas
+Iodine,0,solid,0,0,0
+Iron,0,solid,0,0,0
+Lead,0,solid,0,0,0
+Lead Oxide,-219.41,solid,0,0,0
+Magnesium,0,solid,0,0,0
+Magnesium Chloride,641.62,solid,0,0,0
+Magnesium Hydroxide,-924.66,solid,0,0,0
+Magnesium Oxide,-601.8,solid,0,0,0
+Mercury,0,solid,0,0,0
+Methane,-74.85,gas,-802.68,0,gas
+Methyl Acetate Liquid,-409.4,liquid,-1463.54,0,liquid
+Methanol Liquid,-238.6,liquid,-641.14,0,liquid
+Methanol,-201.2,gas,,-764,gas
+Methyl Amine,-22.49,gas,-975.6,0,gas
+Methyl Chloride,-81.92,gas,674.27,0,gas
+Methyl Ethyl Ketone,0,0,-2271.58,0,liquid
+Naphthalene,0,0,-5034.1,0,solid
+Nickel,0,solid,0,0,0
+Nitric Acid Liquid,-173.23,liquid,0,0,0
+Nitric Acid,-205.57,aqueous,0,0,0
+Nitrobenzene,0,0,-2989.22,0,liquid
+Nitrogen,0,gas,0,0,0
+Nitrogen Dioxide,33.8,gas,33.1,0,gas
+Nitric Oxide,90.37,gas,90.29,0,gas
+Nitrogen Pentoxide,0,0,0,0,0
+Nitrogen Tetraoxide,9.08,gas,0,0,0
+Nitrous Oxide,81.5,gas,82.05,0,gas
+n-Nonane Liquid,-229,liquid,-5693.8,0,liquid
+n-Nonane,0,0,0,-6171,gas
+n-Octane Liquid,-249.9,liquid,-5081.06,0,liquid
+n-Octane,-208.4,gas,,-5512.2,gas
+Oxalic Acid,-826.8,solid,-305.17,0,gas
+Oxygen,0,gas,0,0,0
+n-Pentane Liquid,-173,liquid,-3245.79,0,liquid
+n-Pentane,-146.4,gas,0,-3536.1,gas
+Isopentane Liquid,-179.3,liquid,-3240.09,0,liquid
+Isopentane,-153.69,gas,0,-3529.2,gas
+1-Pentene,-21.29,gas,-3129.74,0,liquid
+Phenol Liquid,-158.1,liquid,-2978.8,0,solid
+Phenol,-96.39,gas,0,0,0
+Phosphoric Acid Solid,-1281.1,solid,0,0,0
+Phosphoric Acid,-1278.6,"aqueous,",0,0,0
+,,1 H2O,,,
+Propane Liquid,-119.8,liquid,0,-2204,liquid
+Propane,-103.8,gas,-2043.18,0,gas
+Propylene,19.71,gas,-1925.75,0,gas
+n-Propyl Alcohol Liquid,-300.7,liquid,-1851.3,0,liquid
+n-Propyl Alcohol,-255.2,gas,0,-2068.6,gas
+Isopropyl Alcohol Liquid,-310.9,liquid,-1835.31,0,liquid
+n-Propyl Benzene Liquid,-38.4,liquid,0,-5218.2,liquid
+n-Propyl Benzene,7.82,gas,0,-5264.48,gas
+Silicon Dioxide,-851,solid,0,0,0
+Sodium Bicarbonate,-945.6,solid,0,0,0
+Sodium Bisulfate,-1126.3,solid,0,0,0
+Sodium Carbonate,-1130.9,solid,0,0,0
+Sodium Chloride,-411,solid,0,0,0
+Sodium Cyanide,-87.5,solid,0,0,0
+Sodium Hydroxide,-426.6,solid,0,0,0
+Sodium Hydroxide,-469.4,aqueous,0,0,0
+Sodium Nitrate,-466.7,solid,0,0,0
+Sodium Sulfate,-1384.5,solid,0,0,0
+Sodium Sulfide,-366.1,solid,0,0,0
+Sodium Thiosulfate,-1117.1,solid,0,0,0
+Sulfur(rhombic),0,solid,0,0,0
+Sulfur(monoclinic),0.3,solid,0,0,0
+Sulfur Dioxide,-296.9,gas,0,0,0
+Sulfur Trioxide,-395.18,gas,0,0,0
+Sulfuric Acid Liquid,-811.32,liquid,0,0,0
+Sulfuric Acid,-907.51,aqueous,0,0,0
+Toluene Liquid,12,liquid,-3738.57,0,liquid
+Toluene,50,gas,0,-3947.9,gas
+Water Liquid,-285.84,liquid,0,0,0
+Water,-241.83,gas,0,0,0
+m-Xylene Liquid,-25.42,liquid,-4338.28,0,liquid
+m-Xylene,17.24,gas,0,-4594.5,gas
+o-Xylene Liquid,24.44,liquid,-4339.41,0,liquid
+o-Xylene,18.99,gas,0,-4596.3,gas
+p-Xylene Liquid,24.43,liquid,-4339.49,0,liquid
+p-Xylene,17.95,gas,0,-4595.2,gas
+Zinc,0,solid,0,0,0
